@@ -1,34 +1,40 @@
-# CineRules — Rule-Based Movie Recommendation & Booking
+# CineRules | Explainable Movie Recommendation System
 
-CineRules is an educational movie recommender that uses explicit IF–THEN rules and forward chaining to rank movies from a small sample catalogue. It asks about age, mood, genre, language, group, preferred show time, budget, and duration.
+CineRules is an academic expert-system prototype that recommends movies using explicit **IF–THEN production rules** and forward chaining. It demonstrates how a rule-based system can filter and rank options while explaining why a recommendation was made.
 
-## Features
-- Filters movies using age-certificate and ticket-budget constraints.
-- Scores and ranks eligible movies against user preferences.
-- Explains recommendations by listing the rules that fired.
-- Includes a rule-base view in the browser interface.
-- Demonstrates show selection, seat validation, price calculation, and simulated booking confirmation.
+## Highlights
+- Considers preferences such as age suitability, mood, genre, language, group, showtime, budget, and duration.
+- Filters out movies that do not meet key constraints.
+- Scores and ranks the remaining sample movies.
+- Explains recommendations through the rules that fired.
+- Includes a browser interface and a Python command-line version.
+- Demonstrates show selection and a simulated booking flow.
+
+## Tech stack
+Python · HTML · CSS · JavaScript
 
 ## Project files
-- `index.html` — self-contained browser interface (HTML, CSS, JavaScript).
-- `movie_recommender.py` — Python command-line implementation.
+- `index.html` — self-contained browser application.
+- `movie_recommender.py` — Python CLI implementation.
 
-## Run locally
-### Browser version
-Open `index.html` in a modern browser.
+## Run the project
 
-### Python version
-Install Python 3, open a terminal in this folder, and run:
+**Browser version:** open `index.html` in a modern browser.
 
+**Python version:**
 ```bash
 python movie_recommender.py
 ```
 
-## Important scope note
-This is a college-project prototype. Movie details, ratings, prices, and showtimes are sample data. Seat availability and bookings are simulated locally; there is no live cinema inventory, payment gateway, or real ticket purchase.
+## How the recommendation flow works
+1. Collect user preferences.
+2. Apply eligibility and constraint rules.
+3. Use forward chaining to evaluate applicable rules.
+4. Score and rank matching sample movies.
+5. Show the recommendations with explanations.
 
-## AI concepts demonstrated
-Knowledge representation, production rules, forward chaining, filtering, scoring, ranking, and explainable recommendations.
+## Scope and limitations
+This is an educational prototype. Movie information, ratings, prices, and showtimes are sample data. Seat availability and booking confirmation are simulated locally; the project does not connect to live cinema inventory or process payments.
 
 ## Author
-Utkarsha Doke
+**Utkarsha Doke**
